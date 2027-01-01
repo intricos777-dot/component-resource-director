@@ -168,7 +168,7 @@ def load_policy(path: str | Path | None = None) -> Policy:
         raise FileNotFoundError(
             f"policy file not found: {p}\n"
             "Create it from the example: "
-            "cp /home/livings/Projects/component-resource-director/"
+            "cp /home/sin/Projects/component-resource-director/"
             "config/policy.example.toml ~/.config/component-resource-director/policy.toml"
         )
     with p.open("rb") as fh:

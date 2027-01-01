@@ -18,7 +18,7 @@ drives every design decision below.
 ## Quick start
 
 ```bash
-cd /home/livings/Projects/component-resource-director
+cd /home/sin/Projects/component-resource-director
 ./install.sh                      # installs the unit, does NOT start it
                                   # runs the test suite + live validation
 

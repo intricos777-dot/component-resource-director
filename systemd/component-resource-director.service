@@ -1,6 +1,6 @@
 [Unit]
 Description=Component Resource Director (demand-driven allocation for user services)
-Documentation=file:///home/livings/Projects/component-resource-director/README.md
+Documentation=file:///home/sin/Projects/component-resource-director/README.md
 After=default.target
 # Start well after the session so it never competes with login.
 PartOf=graphical-session.target
@@ -11,7 +11,7 @@ StartLimitBurst=3
 
 [Service]
 Type=simple
-WorkingDirectory=/home/livings/Projects/component-resource-director
+WorkingDirectory=/home/sin/Projects/component-resource-director
 ExecStart=/usr/bin/python3 -m crd.daemon --state %S/component-resource-director/state.json
 ExecReload=/usr/bin/python3 -m crd.cli report
 Restart=on-failure
